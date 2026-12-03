@@ -114,7 +114,10 @@ fn main() {
 
     println!("default     : {}", 1.0 / 3.0);
     println!("2 desimal   : {:.2}", 1.0 / 3.0);
-    println!("padding     : [{:>8}] [{:<8}] [{:^8}]", "kanan", "kiri", "tengah");
+    println!(
+        "padding     : [{:>8}] [{:<8}] [{:^8}]",
+        "kanan", "kiri", "tengah"
+    );
     println!("nol di depan: {:05}", 42);
 }
 

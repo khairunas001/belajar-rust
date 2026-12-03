@@ -5,7 +5,9 @@ use rust_basics::{celsius_ke_fahrenheit, fizzbuzz, hitung_vokal};
 #[test]
 fn konversi_suhu_dari_luar_crate() {
     assert_eq!(celsius_ke_fahrenheit(0.0), 32.0);
-    assert_eq!(celsius_ke_fahrenheit(37.0), 98.6);
+    // Perbandingan float memakai toleransi, bukan `==`.
+    let f = celsius_ke_fahrenheit(37.0);
+    assert!((f - 98.6).abs() < 1e-9, "hasil {f} tidak mendekati 98.6");
 }
 
 #[test]
