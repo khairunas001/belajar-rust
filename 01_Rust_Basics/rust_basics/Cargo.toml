@@ -1,0 +1,8 @@
+[package]
+name = "rust_basics"
+version = "0.1.0"
+edition = "2024"
+description = "Fase 1 — dasar-dasar bahasa Rust (variabel, tipe, String, control flow, fungsi)"
+default-run = "rust_basics"
+
+[dependencies]

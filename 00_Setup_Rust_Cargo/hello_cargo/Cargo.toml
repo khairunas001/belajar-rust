@@ -1,0 +1,13 @@
+[package]
+name = "hello_cargo"
+version = "0.1.0"
+edition = "2024"
+description = "Fase 0 — proyek latihan setup Rust & Cargo"
+default-run = "hello_cargo"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
