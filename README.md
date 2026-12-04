@@ -10,3 +10,5 @@ Catatan dan latihan belajar Rust — dari setup Cargo sampai project akhir, deng
 | 01 | `01_Rust_Basics` | Dasar-dasar Rust |
 
 Repo ini diperbarui secara bertahap seiring progres belajar.
+
+Kontribusi terbuka untuk siapa saja yang ingin belajar Rust bersama.
