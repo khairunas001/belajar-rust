@@ -17,7 +17,7 @@
 /// * `lebar`   - sisi lebar
 fn luas_persegi_panjang(panjang: u32, lebar: u32) -> u32 {
     // TODO: ganti baris ini dengan rumus luas.
-    todo!("hitung panjang * lebar")
+    return panjang * lebar;
 }
 
 fn main() {
