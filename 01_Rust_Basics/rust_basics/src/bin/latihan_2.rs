@@ -6,12 +6,12 @@
 /// Konversi Celsius -> Fahrenheit.
 /// Rumus: F = C * 9/5 + 32
 fn celsius_ke_fahrenheit(celsius: f64) -> f64 {
-    todo!("hitung konversi suhu")
+    celsius * 9.0 / 5.0 + 32.0
 }
 
 /// Rata-rata dari tiga bilangan.
 fn rata_rata(a: f64, b: f64, c: f64) -> f64 {
-    todo!("hitung rata-rata")
+    (a + b + c) / 3.0
 }
 
 /// Kuadrat dari `n`.
@@ -19,13 +19,23 @@ fn rata_rata(a: f64, b: f64, c: f64) -> f64 {
 /// Perhatikan: saat ini fungsi ini compile tapi SALAH (mengembalikan n).
 /// Perbaiki tanpa mengubah tanda tangan fungsi.
 fn kuadrat(n: i64) -> i64 {
-    n
+    n*n
 }
 
 /// Kembalikan (nilai terkecil, nilai terbesar) dari sebuah slice.
 /// Gunakan `for`, bukan fungsi bawaan seperti `iter().min()`.
 fn min_max(angka: &[i32]) -> (i32, i32) {
-    todo!("loop sekali, simpan min dan max")
+    let mut min = angka[0];
+    let mut max = angka[0];
+    for &x in angka {
+        if x < min {
+            min = x;
+        }
+        if x > max {
+            max = x;
+        }
+    }
+    (min, max)
 }
 
 fn main() {

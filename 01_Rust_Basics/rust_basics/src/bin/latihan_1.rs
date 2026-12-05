@@ -11,6 +11,9 @@ fn main() {
     //       1) tambahkan `mut`
     //       2) pakai shadowing (`let stok = ...;`)
     // ---------------------------------------------------------------
+    let mut stok = 10;
+    stok -= 3;
+    println!("cara mut       : stok = {stok}");
     // let stok = 10;
     // stok = stok - 3;
 
@@ -25,7 +28,7 @@ fn main() {
     //     `.unwrap()` dipakai dulu di sini (dibahas tuntas di Fase 5).
     // ---------------------------------------------------------------
     let angka_teks = "21";
-    let angka: i32 = 0; // TODO
+    let angka: i32 = angka_teks.parse().unwrap();
     println!("{angka_teks} x 2 = {}", angka * 2);
 
     // ---------------------------------------------------------------
@@ -36,7 +39,6 @@ fn main() {
     let jumlah_penduduk: u64 = 278_000_000;
     let aktif: bool = true;
     let inisial: char = 'K';
-
     println!("suhu={suhu} penduduk={jumlah_penduduk} aktif={aktif} inisial={inisial}");
 
     // ---------------------------------------------------------------
@@ -46,6 +48,9 @@ fn main() {
     // ---------------------------------------------------------------
     // let maksimal: u8 = 255;
     // let lewat_batas = maksimal + 1;
+    let maksimal: u8 = 255;
+    let lewat_batas = maksimal.wrapping_add(1); // 0
+    println!("255 + 1 (wrapping) = {lewat_batas}");
 
     // ---------------------------------------------------------------
     // (e) Bonus: cetak ukuran tipe-tipe ini di memori.
